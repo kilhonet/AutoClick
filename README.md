@@ -1,12 +1,12 @@
 # AutoClick
 
-**A free Windows auto clicker that clicks the spot you choose at the interval you choose — and can remember a sequence of spots to click one after another.**
+**A free Windows and macOS auto clicker that clicks the spot you choose at the interval you choose — and can remember a sequence of spots to click one after another.**
 
 English · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)
 
 > This document is a translation. If anything differs, the [Korean version](README.ko.md) is authoritative.
 
-![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20(64--bit)-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20(64--bit)%20%7C%20macOS-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/autoclick?lang=en)
 
@@ -29,8 +29,8 @@ If you need to click several spots in turn rather than just one, use **Record**.
 - **Save patterns** — save a record list to a file and open it when you need it. The last list comes back the next time you start.
 - **Repeat count** — stops by itself after a set number of clicks. Leave it empty to keep clicking until you stop it.
 - **Keep the cursor** — after clicking the chosen spot, moves the mouse cursor back to where it was.
-- **Notices** — a Windows notification tells you when clicking starts and stops. The start notice also shows the stop hotkey.
-- **Dark mode** — follows the Windows app mode (light or dark).
+- **Notices** — a notification tells you when clicking starts and stops. The start notice also shows the stop hotkey.
+- **Dark mode** — follows the Windows app mode (light or dark) and the macOS appearance.
 - **8 languages** — Korean · English · Japanese · Chinese · Russian · Italian · French · Spanish.
 
 ## Download / Installation
@@ -39,8 +39,11 @@ If you need to click several spots in turn rather than just one, use **Record**.
 |---|---|
 | Installer | [Download](https://down.kilho.net/autoclick?lang=en) |
 | Portable (ZIP) | [Download](https://down.kilho.net/autoclick?lang=en&nosetup) |
+| macOS | [Download](https://down.kilho.net/autoclick?lang=en&mac) |
 
-The installer starts AutoClick as soon as installation finishes. For the portable version, unzip it and run `AutoClick.exe`. Both versions have the same features.
+The installer lets you choose whether to create a desktop shortcut, and starts AutoClick as soon as installation finishes. For the portable version, unzip it and run `AutoClick.exe`. Both versions have the same features.
+
+The macOS version has the same screen and features. The first time you run it, allow Accessibility access so it can click.
 
 ## Usage
 
@@ -81,7 +84,7 @@ Enter a range in the two **Delay** boxes. For example, `00:01.00` and `00:03.00`
 When you change the first box and move to another box, the second box follows the first. Once you edit the second box yourself, AutoClick keeps that value, so to set a range enter the first box first and the second box after it. If the second box is smaller than the first, it is raised to match the first.
 
 **Click a set number of times and stop**
-Enter a number in **Repeat**. AutoClick stops by itself after that many clicks and, if **Use notice** is on, shows the notice "The run finished after the repeat count was reached." while AutoClick flashes on the taskbar. Leave the box empty (with **none** shown faintly) to keep clicking until you stop it. A double click counts as one.
+Enter a number in **Repeat**. AutoClick stops by itself after that many clicks and, if **Use notice** is on, shows the notice "The run finished after the repeat count was reached." while AutoClick flashes on the taskbar (on macOS, its Dock icon bounces). Leave the box empty (with **none** shown faintly) to keep clicking until you stop it. A double click counts as one.
 
 **Click several spots in turn (Record)**
 1. Choose the button, click and delay under **Mouse settings**.
@@ -101,7 +104,7 @@ Use **Save** to keep the current list as a file, and **Open** to load it when yo
 A single interval appears like `00:01.00` and a range like `01:01.00~05:03.00`, the same form as the input boxes. If a long range looks cut off, hover over it or drag the border between column headers to widen the column.
 
 **Change a hotkey**
-Click a box under **Hotkey settings** and it changes to "Press a key". Press the key you want, or a combination with **Ctrl** · **Alt** · **Shift** (for example **Ctrl+Shift+F3**), and it is changed and saved right away. Press **Esc** in the box to clear that hotkey (**None**). Pick a key that games or other programs you use don't rely on.
+Click a box under **Hotkey settings** and it changes to "Press a key". Press the key you want, or a combination with **Ctrl** · **Alt** · **Shift** (for example **Ctrl+Shift+F3**), and it is changed and saved right away. On macOS you can also use **⌘** in the combination. Press **Esc** in the box to clear that hotkey (**None**). Pick a key that games or other programs you use don't rely on.
 
 **When a hotkey clashes with another program**
 If another program is already using the same key, AutoClick tells you. Change to a different key or close that program; once that program is closed, restarting AutoClick picks up your original key again. If you enter the same key for both hotkeys, AutoClick tells you it is already used by the other function and does not accept it.
@@ -127,15 +130,15 @@ There is no separate settings window. Hotkeys, **Position** and **Use notice** a
 
 | Item | Follows |
 |---|---|
-| Language | Windows regional settings (English if the language is not supported) |
-| Colors | Windows app mode (light or dark) — changes apply immediately while AutoClick is open |
+| Language | Windows regional settings, macOS language settings (English if the language is not supported) |
+| Colors | Windows app mode (light or dark), macOS appearance — changes apply immediately while AutoClick is open |
 
 ## Requirements
 
 - Windows 10 · Windows 11 (64-bit)
-- No administrator rights needed.
+- macOS 10.13 or later (Accessibility access required)
 - No other components need to be installed.
-- The internet connection is used only for new-version notices. Every feature works without a connection.
+- Every feature works without an internet connection.
 
 ## Updates
 

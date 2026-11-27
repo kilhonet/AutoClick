@@ -1,12 +1,12 @@
 # AutoClick
 
-**Un clicador automático gratuito para Windows que hace clic por usted en el punto que elija, con el intervalo que elija, y que además puede memorizar una secuencia de puntos para pulsarlos uno tras otro.**
+**Un clicador automático gratuito para Windows y macOS que hace clic por usted en el punto que elija, con el intervalo que elija, y que además puede memorizar una secuencia de puntos para pulsarlos uno tras otro.**
 
 [English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · Español · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md)
 
 > Este documento es una traducción. Si hay alguna diferencia, la [versión en coreano](README.ko.md) es la que prevalece.
 
-![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20(64--bit)-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20(64--bit)%20%7C%20macOS-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/autoclick?lang=es)
 
@@ -29,8 +29,8 @@ Si no basta con un solo punto y necesita pulsar varios por turnos, use el regist
 - **Guardar patrones** — guarde la lista en un archivo y ábrala cuando la necesite. La última lista vuelve tal cual la próxima vez que inicie el programa.
 - **Número de repeticiones** — se detiene solo tras un número de clics fijado. Si deja el campo vacío, sigue pulsando hasta que lo detenga.
 - **Mantener el cursor** — tras pulsar el punto elegido, devuelve el cursor del ratón a donde estaba.
-- **Avisos** — una notificación de Windows le avisa cuando empieza y cuando se detiene. El aviso de inicio muestra también la tecla para detenerlo.
-- **Modo oscuro** — sigue el modo de aplicación de Windows (claro u oscuro).
+- **Avisos** — una notificación le avisa cuando empieza y cuando se detiene. El aviso de inicio muestra también la tecla para detenerlo.
+- **Modo oscuro** — sigue el modo de aplicación de Windows (claro u oscuro) y la apariencia de macOS.
 - **8 idiomas** — coreano · inglés · japonés · chino · ruso · italiano · francés · español.
 
 ## Descarga / Instalación
@@ -39,8 +39,11 @@ Si no basta con un solo punto y necesita pulsar varios por turnos, use el regist
 |---|---|
 | Instalador | [Descargar](https://down.kilho.net/autoclick?lang=es) |
 | Portátil (ZIP) | [Descargar](https://down.kilho.net/autoclick?lang=es&nosetup) |
+| macOS | [Descargar](https://down.kilho.net/autoclick?lang=es&mac) |
 
-El instalador abre AutoClick en cuanto termina la instalación. Para la versión portátil, descomprima el ZIP y ejecute `AutoClick.exe`. Las dos versiones tienen las mismas funciones.
+El instalador le permite elegir si crear un acceso directo en el escritorio y abre AutoClick en cuanto termina la instalación. Para la versión portátil, descomprima el ZIP y ejecute `AutoClick.exe`. Las dos versiones tienen las mismas funciones.
+
+La versión para macOS tiene la misma pantalla y las mismas funciones. La primera vez que la abra, conceda el permiso de Accesibilidad para que pueda hacer clic.
 
 ## Uso
 
@@ -81,7 +84,7 @@ Escriba un rango en los dos campos de **Retraso**. Por ejemplo, con `00:01.00` y
 Al cambiar el primer campo y pasar a otro, el segundo se ajusta al primero. Una vez que usted edita el segundo campo, AutoClick conserva ese valor; así que, para fijar un rango, rellene primero el primer campo y después el segundo. Si el segundo es menor que el primero, se sube hasta igualar al primero.
 
 **Pulsar un número fijo de veces y parar**
-Escriba un número en **Repetir**. AutoClick se detiene solo tras ese número de clics y, si **Usar avisos** está activado, muestra el aviso «La ejecución ha finalizado al alcanzar el número de repeticiones.» mientras AutoClick parpadea en la barra de tareas. Deje el campo vacío (con **ninguno** en gris) para seguir pulsando hasta que lo detenga. Un doble clic cuenta como uno.
+Escriba un número en **Repetir**. AutoClick se detiene solo tras ese número de clics y, si **Usar avisos** está activado, muestra el aviso «La ejecución ha finalizado al alcanzar el número de repeticiones.» mientras AutoClick parpadea en la barra de tareas (en macOS, su icono rebota en el Dock). Deje el campo vacío (con **ninguno** en gris) para seguir pulsando hasta que lo detenga. Un doble clic cuenta como uno.
 
 **Pulsar varios puntos por turnos (registro)**
 1. Elija el botón, el tipo de clic y el retraso en **Configuración del Ratón**.
@@ -101,7 +104,7 @@ Use **Guardar** para conservar la lista actual en un archivo y **Abrir** para ca
 Un intervalo único aparece como `00:01.00` y un rango como `01:01.00~05:03.00`, con la misma forma que los campos de entrada. Si un rango largo se ve cortado, pase el ratón por encima o arrastre el borde entre los títulos de columna para ensancharla.
 
 **Cambiar una tecla de acceso rápido**
-Haga clic en un campo de **Configuración de teclas de acceso rápido** y cambiará a «Pulse una tecla». Pulse la tecla que quiera, o una combinación con **Ctrl** · **Alt** · **Shift** (por ejemplo **Ctrl+Shift+F3**), y se cambia y guarda al instante. Pulse **Esc** en el campo para dejar esa tecla vacía (**Ninguno**). Elija una tecla que no usen los juegos u otros programas que utiliza.
+Haga clic en un campo de **Configuración de teclas de acceso rápido** y cambiará a «Pulse una tecla». Pulse la tecla que quiera, o una combinación con **Ctrl** · **Alt** · **Shift** (por ejemplo **Ctrl+Shift+F3**), y se cambia y guarda al instante. En macOS también puede usar **⌘** en la combinación. Pulse **Esc** en el campo para dejar esa tecla vacía (**Ninguno**). Elija una tecla que no usen los juegos u otros programas que utiliza.
 
 **Cuando una tecla coincide con la de otro programa**
 Si otro programa ya usa la misma tecla, AutoClick se lo indica. Cambie a otra tecla o cierre ese programa; una vez cerrado, al volver a abrir AutoClick su tecla original vuelve a funcionar. Si pone la misma tecla en las dos funciones, AutoClick le indica que ya se usa en otra función y no la acepta.
@@ -127,15 +130,15 @@ No hay una ventana de configuración aparte. Las teclas de acceso rápido, **Pos
 
 | Elemento | Sigue |
 |---|---|
-| Idioma | La configuración regional de Windows (inglés si el idioma no está disponible) |
-| Colores | El modo de aplicación de Windows (claro u oscuro) — los cambios se aplican al instante con AutoClick abierto |
+| Idioma | La configuración regional de Windows o la configuración de idioma de macOS (inglés si el idioma no está disponible) |
+| Colores | El modo de aplicación de Windows (claro u oscuro) o la apariencia de macOS — los cambios se aplican al instante con AutoClick abierto |
 
 ## Requisitos
 
 - Windows 10 · Windows 11 (64 bits)
-- No necesita permisos de administrador.
+- macOS 10.13 o posterior (requiere el permiso de Accesibilidad)
 - No hace falta instalar ningún otro componente.
-- La conexión a Internet solo se usa para los avisos de versión nueva. Todas las funciones van sin conexión.
+- Todas las funciones van sin conexión a Internet.
 
 ## Actualizaciones
 

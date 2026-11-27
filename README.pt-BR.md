@@ -1,12 +1,12 @@
 # AutoClick
 
-**Um clicador automático gratuito para Windows que clica por você no ponto e no intervalo que você escolher — e que pode memorizar uma sequência de pontos para clicar um após o outro.**
+**Um clicador automático gratuito para Windows e macOS que clica por você no ponto e no intervalo que você escolher — e que pode memorizar uma sequência de pontos para clicar um após o outro.**
 
 [English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md) · Português (Brasil) · [Français](README.fr.md)
 
 > Este documento é uma tradução. Em caso de divergência, a [versão em coreano](README.ko.md) prevalece.
 
-![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20(64--bit)-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20(64--bit)%20%7C%20macOS-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/autoclick?lang=pt)
 
@@ -31,8 +31,8 @@ Se for preciso clicar em vários pontos, um de cada vez, e não em um só, use o
 - **Salvar padrões** — salve a lista em um arquivo e abra quando precisar. A última lista volta como estava na próxima vez que o programa for aberto.
 - **Número de repetições** — para sozinho depois de um número definido de cliques. Deixe o campo vazio para continuar clicando até você parar.
 - **Manter o cursor** — depois de clicar no ponto escolhido, devolve o cursor do mouse para onde estava.
-- **Avisos** — uma notificação do Windows avisa quando os cliques começam e param. O aviso de início também mostra o atalho para parar.
-- **Modo escuro** — segue o modo de aplicativo do Windows (claro ou escuro).
+- **Avisos** — uma notificação avisa quando os cliques começam e param. O aviso de início também mostra o atalho para parar.
+- **Modo escuro** — segue o modo de aplicativo do Windows (claro ou escuro) e a aparência do macOS.
 - **8 idiomas** — coreano · inglês · japonês · chinês · russo · italiano · francês · espanhol.
 
 ## Download / Instalação
@@ -41,8 +41,11 @@ Se for preciso clicar em vários pontos, um de cada vez, e não em um só, use o
 |---|---|
 | Instalador | [Baixar](https://down.kilho.net/autoclick?lang=pt) |
 | Portátil (ZIP) | [Baixar](https://down.kilho.net/autoclick?lang=pt&nosetup) |
+| macOS | [Baixar](https://down.kilho.net/autoclick?lang=pt&mac) |
 
-O instalador abre o AutoClick assim que a instalação termina. Na versão portátil, descompacte o ZIP e execute `AutoClick.exe`. As duas versões têm os mesmos recursos.
+O instalador permite escolher se cria um atalho na área de trabalho e abre o AutoClick assim que a instalação termina. Na versão portátil, descompacte o ZIP e execute `AutoClick.exe`. As duas versões têm os mesmos recursos.
+
+A versão para macOS tem a mesma tela e os mesmos recursos. Na primeira vez que abrir, permita o acesso de Acessibilidade para que ela possa clicar.
 
 ## Como usar
 
@@ -83,7 +86,7 @@ Digite uma faixa nos dois campos de **Delay**. Por exemplo, `00:01.00` e `00:03.
 Ao mudar o primeiro campo e passar para outro, o segundo acompanha o primeiro. Depois que você mesmo edita o segundo campo, o AutoClick mantém esse valor; para definir uma faixa, preencha primeiro o primeiro campo e depois o segundo. Se o segundo for menor que o primeiro, ele sobe até igualar o primeiro.
 
 **Clicar um número fixo de vezes e parar**
-Digite um número em **Repeat**. O AutoClick para sozinho depois desse número de cliques e, se **Use notice** estiver ligado, mostra o aviso "The run finished after the repeat count was reached." enquanto o AutoClick pisca na barra de tarefas. Deixe o campo vazio (com **none** em cinza) para continuar clicando até você parar. Um clique duplo conta como um.
+Digite um número em **Repeat**. O AutoClick para sozinho depois desse número de cliques e, se **Use notice** estiver ligado, mostra o aviso "The run finished after the repeat count was reached." enquanto o AutoClick pisca na barra de tarefas (no macOS, o ícone no Dock salta). Deixe o campo vazio (com **none** em cinza) para continuar clicando até você parar. Um clique duplo conta como um.
 
 **Clicar em vários pontos, um de cada vez (Record)**
 1. Escolha o botão, o clique e o delay em **Mouse settings**.
@@ -103,7 +106,7 @@ Use **Save** para guardar a lista atual em um arquivo e **Open** para carregá-l
 Um intervalo único aparece como `00:01.00` e uma faixa como `01:01.00~05:03.00`, na mesma forma dos campos de entrada. Se uma faixa longa parecer cortada, passe o mouse sobre ela ou arraste a divisa entre os títulos das colunas para alargar a coluna.
 
 **Trocar um atalho**
-Clique em um campo de **Hotkey settings** e ele muda para "Press a key". Pressione a tecla desejada, ou uma combinação com **Ctrl** · **Alt** · **Shift** (por exemplo **Ctrl+Shift+F3**), e ela é trocada e salva na hora. Pressione **Esc** no campo para deixar esse atalho vazio (**None**). Escolha uma tecla que seus jogos ou outros programas não usem.
+Clique em um campo de **Hotkey settings** e ele muda para "Press a key". Pressione a tecla desejada, ou uma combinação com **Ctrl** · **Alt** · **Shift** (por exemplo **Ctrl+Shift+F3**), e ela é trocada e salva na hora. No macOS você também pode usar **⌘** na combinação. Pressione **Esc** no campo para deixar esse atalho vazio (**None**). Escolha uma tecla que seus jogos ou outros programas não usem.
 
 **Quando um atalho coincide com o de outro programa**
 Se outro programa já usa a mesma tecla, o AutoClick avisa. Troque de tecla ou feche aquele programa; depois que ele for fechado, abrir o AutoClick de novo reativa a sua tecla original. Se você colocar a mesma tecla nos dois atalhos, o AutoClick avisa que ela já é usada pela outra função e não a aceita.
@@ -129,15 +132,15 @@ Não há uma janela de configurações separada. Os atalhos, **Position** e **Us
 
 | Item | Segue |
 |---|---|
-| Idioma | As configurações regionais do Windows (inglês se o idioma não for suportado) |
-| Cores | O modo de aplicativo do Windows (claro ou escuro) — a mudança vale na hora com o AutoClick aberto |
+| Idioma | As configurações regionais do Windows ou as configurações de idioma do macOS (inglês se o idioma não for suportado) |
+| Cores | O modo de aplicativo do Windows (claro ou escuro) ou a aparência do macOS — a mudança vale na hora com o AutoClick aberto |
 
 ## Requisitos
 
 - Windows 10 · Windows 11 (64 bits)
-- Não precisa de permissão de administrador.
+- macOS 10.13 ou posterior (requer permissão de Acessibilidade)
 - Nenhum outro componente precisa ser instalado.
-- A conexão com a internet é usada só para avisos de nova versão. Todos os recursos funcionam sem conexão.
+- Todos os recursos funcionam sem conexão com a internet.
 
 ## Atualizações
 

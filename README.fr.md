@@ -1,12 +1,12 @@
 # AutoClick
 
-**Un clic automatique gratuit pour Windows qui clique à votre place à l'endroit et à l'intervalle choisis — et qui peut mémoriser une suite d'emplacements à cliquer l'un après l'autre.**
+**Un clic automatique gratuit pour Windows et macOS qui clique à votre place à l'endroit et à l'intervalle choisis — et qui peut mémoriser une suite d'emplacements à cliquer l'un après l'autre.**
 
 [English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · Français
 
 > Ce document est une traduction. En cas de différence, la [version coréenne](README.ko.md) fait foi.
 
-![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20(64--bit)-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20(64--bit)%20%7C%20macOS-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/autoclick?lang=fr)
 
@@ -29,8 +29,8 @@ S'il faut cliquer plusieurs endroits à tour de rôle et non un seul, utilisez l
 - **Modèles enregistrés** — enregistrez la liste dans un fichier et ouvrez-la quand vous en avez besoin. La dernière liste revient telle quelle au lancement suivant.
 - **Nombre de répétitions** — s'arrête tout seul après un nombre de clics fixé. Laissez le champ vide pour cliquer jusqu'à ce que vous arrêtiez.
 - **Curseur conservé** — après avoir cliqué l'endroit choisi, remet le curseur de la souris là où il était.
-- **Avis** — une notification Windows vous prévient au démarrage et à l'arrêt. L'avis de démarrage indique aussi le raccourci pour arrêter.
-- **Mode sombre** — suit le mode des applications de Windows (clair ou sombre).
+- **Avis** — une notification vous prévient au démarrage et à l'arrêt. L'avis de démarrage indique aussi le raccourci pour arrêter.
+- **Mode sombre** — suit le mode des applications de Windows (clair ou sombre) et l'apparence de macOS.
 - **8 langues** — coréen · anglais · japonais · chinois · russe · italien · français · espagnol.
 
 ## Téléchargement / Installation
@@ -39,8 +39,11 @@ S'il faut cliquer plusieurs endroits à tour de rôle et non un seul, utilisez l
 |---|---|
 | Installateur | [Télécharger](https://down.kilho.net/autoclick?lang=fr) |
 | Portable (ZIP) | [Télécharger](https://down.kilho.net/autoclick?lang=fr&nosetup) |
+| macOS | [Télécharger](https://down.kilho.net/autoclick?lang=fr&mac) |
 
-L'installateur lance AutoClick dès la fin de l'installation. Pour la version portable, décompressez le ZIP et lancez `AutoClick.exe`. Les deux versions ont les mêmes fonctions.
+L'installateur vous laisse choisir de créer ou non un raccourci sur le bureau, et lance AutoClick dès la fin de l'installation. Pour la version portable, décompressez le ZIP et lancez `AutoClick.exe`. Les deux versions ont les mêmes fonctions.
+
+La version macOS a le même écran et les mêmes fonctions. Au premier lancement, autorisez l'accès Accessibilité pour qu'elle puisse cliquer.
 
 ## Utilisation
 
@@ -81,7 +84,7 @@ Saisissez une plage dans les deux champs **Délai**. Par exemple, `00:01.00` et 
 Quand vous modifiez le premier champ puis passez à un autre, le second suit le premier. Dès que vous modifiez vous-même le second champ, AutoClick conserve cette valeur ; pour fixer une plage, remplissez donc d'abord le premier champ, puis le second. Si le second est plus petit que le premier, il est remonté à la valeur du premier.
 
 **Cliquer un nombre de fois fixé puis s'arrêter**
-Saisissez un nombre dans **Répéter**. AutoClick s'arrête tout seul après ce nombre de clics et, si **Utiliser les avis** est activé, affiche l'avis « L'exécution est terminée : le nombre de répétitions est atteint. » tandis qu'AutoClick clignote dans la barre des tâches. Laissez le champ vide (avec **aucun** en grisé) pour cliquer jusqu'à ce que vous arrêtiez. Un double clic compte pour un.
+Saisissez un nombre dans **Répéter**. AutoClick s'arrête tout seul après ce nombre de clics et, si **Utiliser les avis** est activé, affiche l'avis « L'exécution est terminée : le nombre de répétitions est atteint. » tandis qu'AutoClick clignote dans la barre des tâches (sur macOS, son icône rebondit dans le Dock). Laissez le champ vide (avec **aucun** en grisé) pour cliquer jusqu'à ce que vous arrêtiez. Un double clic compte pour un.
 
 **Cliquer plusieurs endroits à tour de rôle (Enregistrement)**
 1. Choisissez le bouton, le clic et le délai dans **Paramètres de la souris**.
@@ -101,7 +104,7 @@ Utilisez **Enregistrer** pour garder la liste actuelle dans un fichier, et **Ouv
 Un intervalle unique s'affiche comme `00:01.00` et une plage comme `01:01.00~05:03.00`, sous la même forme que les champs de saisie. Si une longue plage paraît coupée, survolez-la ou faites glisser la limite entre les en-têtes de colonnes pour élargir la colonne.
 
 **Changer un raccourci**
-Cliquez sur un champ de **Paramètres des raccourcis** : il affiche « Appuyez sur une touche ». Appuyez sur la touche voulue, ou sur une combinaison avec **Ctrl** · **Alt** · **Maj** (par exemple **Ctrl+Shift+F3**) : elle est changée et enregistrée aussitôt. Appuyez sur **Échap** dans le champ pour vider ce raccourci (**Aucun**). Choisissez une touche que vos jeux ou autres programmes n'utilisent pas.
+Cliquez sur un champ de **Paramètres des raccourcis** : il affiche « Appuyez sur une touche ». Appuyez sur la touche voulue, ou sur une combinaison avec **Ctrl** · **Alt** · **Maj** (par exemple **Ctrl+Shift+F3**) : elle est changée et enregistrée aussitôt. Sur macOS, vous pouvez aussi utiliser **⌘** dans la combinaison. Appuyez sur **Échap** dans le champ pour vider ce raccourci (**Aucun**). Choisissez une touche que vos jeux ou autres programmes n'utilisent pas.
 
 **Quand un raccourci entre en conflit avec un autre programme**
 Si un autre programme utilise déjà la même touche, AutoClick vous le signale. Changez de touche ou fermez ce programme ; une fois celui-ci fermé, relancer AutoClick réactive votre touche d'origine. Si vous mettez la même touche pour les deux raccourcis, AutoClick indique qu'elle est déjà utilisée par l'autre fonction et la refuse.
@@ -127,15 +130,15 @@ Il n'y a pas de fenêtre de réglages à part. Les raccourcis, **Position** et *
 
 | Élément | Suit |
 |---|---|
-| Langue | Les paramètres régionaux de Windows (anglais si la langue n'est pas prise en charge) |
-| Couleurs | Le mode des applications de Windows (clair ou sombre) — le changement s'applique aussitôt pendant qu'AutoClick est ouvert |
+| Langue | Les paramètres régionaux de Windows ou les réglages de langue de macOS (anglais si la langue n'est pas prise en charge) |
+| Couleurs | Le mode des applications de Windows (clair ou sombre) ou l'apparence de macOS — le changement s'applique aussitôt pendant qu'AutoClick est ouvert |
 
 ## Configuration requise
 
 - Windows 10 · Windows 11 (64 bits)
-- Aucun droit administrateur n'est nécessaire.
+- macOS 10.13 ou version ultérieure (accès Accessibilité requis)
 - Aucun autre composant à installer.
-- La connexion Internet ne sert qu'aux avis de nouvelle version. Toutes les fonctions marchent sans connexion.
+- Toutes les fonctions marchent sans connexion Internet.
 
 ## Mises à jour
 
